@@ -1,0 +1,43 @@
+*{
+  padding: 0;
+  margin: 0;
+
+}
+.title {
+         /* Make the title a block element */
+            /* Take the full available width */
+   white-space: nowrap;   /* Prevent the text from wrapping */
+  overflow: hidden;       /* Hide the part that overflows */
+  text-overflow: ellipsis; /* Add ellipsis (...) at the end if the text is too long */
+}
+
+body{
+    background-color: #282828;
+}
+.logo{
+    font-family: "Roboto Condensed", serif;
+}
+
+/* Styling the entire scrollbar */
+::-webkit-scrollbar {
+    width: 8px; /* Width of the vertical scrollbar */
+    height: 8px; /* Height of the horizontal scrollbar */
+  }
+  
+  /* Styling the track (the background of the scrollbar) */
+  ::-webkit-scrollbar-track {
+    background: #a3a2a2; /* Light gray background for the scrollbar track */
+    border-radius: 10px; /* Rounded corners for the scrollbar track */
+  }
+  
+  /* Styling the thumb (the draggable part of the scrollbar) */
+  ::-webkit-scrollbar-thumb {
+    background: #888; /* Dark gray color for the scrollbar thumb */
+    border-radius: 10px; /* Rounded corners for the scrollbar thumb */
+  }
+  
+  /* Styling the thumb when hovered */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555; /* Darker gray color when the thumb is hovered */
+  }
+  
